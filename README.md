@@ -79,6 +79,12 @@ npm start
 
 
 ```
+**Sample Credentials:**
+- email: user@solumedic.com.au, password: User@1234 ,
+- email: admin@solumedic.com.au, password: Admin@1234
+
+
+
 ## Author
 
 - [@Abishan Parameswaran](https://github.com/deb-abi/solum-clinic-technical-test)
