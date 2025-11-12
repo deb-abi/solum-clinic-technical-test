@@ -81,6 +81,6 @@ npm start
 ```
 ## Author
 
-- [@Abishan Parameswaran](https://www.github.com/octokatherine)
+- [@Abishan Parameswaran](https://github.com/deb-abi/solum-clinic-technical-test)
 
 
